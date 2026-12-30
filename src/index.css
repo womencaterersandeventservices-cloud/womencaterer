@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF6EE;
+  --color-cream: #F3ECE0;
+  --color-sand: #E8DEC9;
+  --color-burgundy: #5E0B10;
+  --color-burgundy-deep: #3E070A;
+  --color-burgundy-soft: #7A141A;
+  --color-gold: #B68239;
+  --color-gold-light: #D9AD66;
+  --color-gold-rule: #D7C19A;
+  --color-forest: #1C3829;
+  --color-forest-soft: #264A37;
+  --color-terracotta: #A5513A;
+  --color-ink: #241916;
+  --color-ink-muted: #5C4B44;
+
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF6EE;
+    color: #241916;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FAF6EE;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: #5E0B10;
+    color: #FAF6EE;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.hero-zoom {
+  animation: heroSubtleZoom 18s ease-out forwards;
+}
+
+@keyframes heroSubtleZoom {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-zoom {
+    animation: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
