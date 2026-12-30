@@ -8,21 +8,21 @@ import { SafeImage } from './SafeImage';
 
 export function HeroSection() {
   const bookingWhatsAppUrl = buildWhatsAppUrl(
-    'Hello Woman Caterers & Event Services, I would like to book catering for an upcoming celebration in Ranchi.',
+    'Hello Women Caterers & Event Services, I would like to book catering for an upcoming celebration in Ranchi.',
     BUSINESS_INFO.bookingWhatsappNumber
   );
 
   return (
     <section
       id="top"
-      aria-label="Woman Caterers & Event Services hero banner"
+      aria-label="Women Caterers & Event Services hero banner"
       className="relative flex min-h-[82vh] w-full items-end overflow-hidden bg-burgundy-deep lg:min-h-[86vh] lg:items-center"
     >
       {/* Full-bleed authentic Indian women-led catering photograph */}
       <div className="absolute inset-0">
         <SafeImage
           src={MEDIA_ASSETS.heroWomenCatering}
-          alt="Woman Caterers & Event Services team presenting a grand traditional Indian wedding buffet counter in Ranchi"
+          alt="Women Caterers & Event Services team presenting a grand traditional Indian wedding buffet counter in Ranchi"
           loading="eager"
           fallbackTitle={BUSINESS_INFO.name}
           className="hero-zoom h-full w-full object-cover object-center sm:object-[center_22%]"

@@ -31,11 +31,21 @@ const REEL_SLIDES: ReelSlide[] = [
     id: 'event-video-1',
     type: 'video',
     src: MEDIA_ASSETS.promoVideo,
-    alt: 'Woman Caterers & Event Services catering video showing hygienic boxed meal preparation in Lalpur, Ranchi',
-    label: 'Featured Video Reel',
+    alt: 'Women Caterers & Event Services catering video showing hygienic boxed meal preparation in Lalpur, Ranchi',
+    label: 'Video Reel 01',
     title: 'Fresh, Hygienic Meal Boxes Prepared On-Site',
     caption:
       'Gloved, attentive service packing steaming rice, rich curries, crisp salad, accompaniments and our signature warmth for events across Ranchi.',
+  },
+  {
+    id: 'event-video-2',
+    type: 'video',
+    src: MEDIA_ASSETS.promoVideo2,
+    alt: 'Women Caterers & Event Services celebration showcase video featuring live kitchen cooking, buffet counters and layered biryani',
+    label: 'Video Reel 02',
+    title: 'Made With Care. Served With Love.',
+    caption:
+      'A glimpse into our live event kitchen, brass buffet spreads, aromatic layered biryani and heartfelt hospitality for every Ranchi celebration.',
   },
   {
     id: 'wedding-counter',
@@ -63,10 +73,11 @@ export function VideoSliderSection() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isMuted, setIsMuted] = useState(true);
   const [isPlaying, setIsPlaying] = useState(true);
-  const [videoError, setVideoError] = useState(false);
+  const [videoErrors, setVideoErrors] = useState<Record<string, boolean>>({});
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
   const activeSlide = REEL_SLIDES[activeIndex];
+  const hasVideoError = Boolean(videoErrors[activeSlide.id]);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -76,7 +87,7 @@ export function VideoSliderSection() {
     } else {
       video.pause();
     }
-  }, [activeSlide.type, isPlaying]);
+  }, [activeSlide.id, activeSlide.type, isPlaying]);
 
   const goPrev = () =>
     setActiveIndex((prev) => (prev - 1 + REEL_SLIDES.length) % REEL_SLIDES.length);
@@ -121,7 +132,7 @@ export function VideoSliderSection() {
               <div className="relative overflow-hidden rounded-sm border border-gold-light/40 bg-[#160305] shadow-2xl">
                 <div className="relative aspect-[9/16] max-h-[580px] w-full overflow-hidden bg-[#120204]">
                   {activeSlide.type === 'video' ? (
-                    videoError ? (
+                    hasVideoError ? (
                       <SafeImage
                         src={MEDIA_ASSETS.heroWomenCatering}
                         alt={activeSlide.alt}
@@ -130,15 +141,25 @@ export function VideoSliderSection() {
                       />
                     ) : (
                       <video
+                        key={activeSlide.id}
                         ref={videoRef}
                         src={activeSlide.src}
-                        poster={MEDIA_ASSETS.heroWomenCatering}
+                        poster={
+                          activeSlide.id === 'event-video-2'
+                            ? MEDIA_ASSETS.indianWeddingBuffet
+                            : MEDIA_ASSETS.heroWomenCatering
+                        }
                         autoPlay
                         loop
                         muted={isMuted}
                         playsInline
                         preload="metadata"
-                        onError={() => setVideoError(true)}
+                        onError={() =>
+                          setVideoErrors((prev) => ({
+                            ...prev,
+                            [activeSlide.id]: true,
+                          }))
+                        }
                         aria-label={activeSlide.alt}
                         className="h-full w-full object-cover object-center"
                       />
@@ -159,7 +180,7 @@ export function VideoSliderSection() {
                       {String(REEL_SLIDES.length).padStart(2, '0')} · {activeSlide.label}
                     </span>
 
-                    {activeSlide.type === 'video' && !videoError && (
+                    {activeSlide.type === 'video' && !hasVideoError && (
                       <div className="flex items-center gap-1.5">
                         <button
                           type="button"
@@ -281,7 +302,7 @@ export function VideoSliderSection() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <a
                 href={buildWhatsAppUrl(
-                  'Hello Woman Caterers & Event Services, I just saw your event video and would like to book catering in Ranchi.',
+                  'Hello Women Caterers & Event Services, I just saw your event video and would like to book catering in Ranchi.',
                   BUSINESS_INFO.bookingWhatsappNumber
                 )}
                 target="_blank"

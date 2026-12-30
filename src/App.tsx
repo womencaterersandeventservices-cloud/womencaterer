@@ -115,7 +115,7 @@ export default function App() {
 
               <div className="mt-6 space-y-4 text-base leading-relaxed text-ink-muted">
                 <p>
-                  Woman Caterers &amp; Event Services believes that great food
+                  Women Caterers &amp; Event Services believes that great food
                   brings people together. We specialise in creating memorable
                   culinary experiences for weddings, family gatherings,
                   celebrations and special occasions.
@@ -560,7 +560,7 @@ export default function App() {
               <div className="flex flex-col overflow-hidden rounded-sm border border-gold-rule bg-ivory lg:col-span-6">
                 <div className="min-h-[340px] flex-1 w-full">
                   <iframe
-                    title="Woman Caterers & Event Services location map — Lalpur, Ranchi, Jharkhand 834001"
+                    title="Women Caterers & Event Services location map — Lalpur, Ranchi, Jharkhand 834001"
                     src={BUSINESS_INFO.mapsEmbedUrl}
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
@@ -627,7 +627,7 @@ export default function App() {
                       </p>
                       <a
                         href={buildWhatsAppUrl(
-                          'Hello Woman Caterers & Event Services, I would like a catering quote for my event in Ranchi.',
+                          'Hello Women Caterers & Event Services, I would like a catering quote for my event in Ranchi.',
                           BUSINESS_INFO.bookingWhatsappNumber
                         )}
                         target="_blank"
@@ -646,7 +646,7 @@ export default function App() {
                       </p>
                       <a
                         href={buildWhatsAppUrl(
-                          'Hello Woman Caterers & Event Services, I would like to connect regarding catering in Ranchi.',
+                          'Hello Women Caterers & Event Services, I would like to connect regarding catering in Ranchi.',
                           BUSINESS_INFO.whatsappNumber
                         )}
                         target="_blank"
@@ -719,7 +719,7 @@ export default function App() {
                   </a>
                   <a
                     href={buildWhatsAppUrl(
-                      'Hello Woman Caterers & Event Services, I would like to book catering in Ranchi.',
+                      'Hello Women Caterers & Event Services, I would like to book catering in Ranchi.',
                       BUSINESS_INFO.bookingWhatsappNumber
                     )}
                     target="_blank"
@@ -731,7 +731,7 @@ export default function App() {
                   </a>
                   <a
                     href={buildWhatsAppUrl(
-                      'Hello Woman Caterers & Event Services, I would like to connect regarding catering.',
+                      'Hello Women Caterers & Event Services, I would like to connect regarding catering.',
                       BUSINESS_INFO.whatsappNumber
                     )}
                     target="_blank"
@@ -773,12 +773,12 @@ export default function App() {
       {/* Compact Floating WhatsApp Quick Action */}
       <a
         href={buildWhatsAppUrl(
-          'Hello Woman Caterers & Event Services, I would like to enquire about catering in Ranchi.',
+          'Hello Women Caterers & Event Services, I would like to enquire about catering in Ranchi.',
           BUSINESS_INFO.bookingWhatsappNumber
         )}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat on WhatsApp with Woman Caterers & Event Services"
+        aria-label="Chat on WhatsApp with Women Caterers & Event Services"
         className="fixed bottom-5 right-5 z-30 inline-flex h-12 w-12 items-center justify-center rounded-full bg-forest text-ivory shadow-lg ring-1 ring-gold-light/40 transition-transform duration-150 hover:scale-105 hover:bg-forest-soft focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
       >
         <MessageCircle className="h-5 w-5" />

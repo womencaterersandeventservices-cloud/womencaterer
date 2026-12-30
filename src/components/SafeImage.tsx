@@ -27,7 +27,7 @@ export function SafeImage({
       >
         <UtensilsCrossed className="mb-3 h-7 w-7 text-gold-light" strokeWidth={1.5} />
         <p className="font-display text-lg font-semibold tracking-wide text-ivory">
-          {fallbackTitle || 'Woman Caterers & Event Services'}
+          {fallbackTitle || 'Women Caterers & Event Services'}
         </p>
         <p className="mt-1 text-xs text-ivory/75">Lalpur, Ranchi</p>
       </div>

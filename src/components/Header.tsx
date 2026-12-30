@@ -23,7 +23,7 @@ export function Header() {
   }, []);
 
   const headerWhatsAppUrl = buildWhatsAppUrl(
-    'Hello Woman Caterers & Event Services, I would like to book catering for an upcoming event in Ranchi.',
+    'Hello Women Caterers & Event Services, I would like to book catering for an upcoming event in Ranchi.',
     BUSINESS_INFO.bookingWhatsappNumber
   );
 
@@ -52,7 +52,7 @@ export function Header() {
         >
           <img
             src={MEDIA_ASSETS.logo}
-            alt="Woman Caterers & Event Services logo"
+            alt="Women Caterers & Event Services logo"
             referrerPolicy="no-referrer"
             className="h-11 w-auto object-contain mix-blend-multiply sm:h-12"
           />
@@ -83,7 +83,7 @@ export function Header() {
             href={BUSINESS_INFO.social.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Follow Woman Caterers & Event Services on Instagram"
+            aria-label="Follow Women Caterers & Event Services on Instagram"
             title="Instagram @womencaterersandeventservices"
             className="inline-flex h-10 w-10 items-center justify-center rounded-sm border border-gold-rule/90 text-burgundy transition-colors duration-150 hover:border-burgundy hover:bg-burgundy hover:text-ivory focus:outline-none focus-visible:ring-2 focus-visible:ring-burgundy"
           >

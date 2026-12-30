@@ -28,7 +28,7 @@ export function Footer() {
             <div className="inline-block rounded-sm bg-ivory p-2.5">
               <img
                 src={MEDIA_ASSETS.logo}
-                alt="Woman Caterers & Event Services"
+                alt="Women Caterers & Event Services"
                 referrerPolicy="no-referrer"
                 className="h-14 w-auto object-contain mix-blend-multiply"
               />
@@ -62,7 +62,7 @@ export function Footer() {
               </a>
               <a
                 href={buildWhatsAppUrl(
-                  'Hello Woman Caterers & Event Services, I would like to discuss catering for my upcoming event.',
+                  'Hello Women Caterers & Event Services, I would like to discuss catering for my upcoming event.',
                   BUSINESS_INFO.bookingWhatsappNumber
                 )}
                 target="_blank"
@@ -139,7 +139,7 @@ export function Footer() {
                 <MessageCircle className="h-4 w-4 shrink-0 text-gold-light" />
                 <a
                   href={buildWhatsAppUrl(
-                    'Hello Woman Caterers & Event Services, I would like to book catering in Ranchi.',
+                    'Hello Women Caterers & Event Services, I would like to book catering in Ranchi.',
                     BUSINESS_INFO.bookingWhatsappNumber
                   )}
                   target="_blank"
@@ -153,7 +153,7 @@ export function Footer() {
                 <MessageCircle className="h-4 w-4 shrink-0 text-gold-light/80" />
                 <a
                   href={buildWhatsAppUrl(
-                    'Hello Woman Caterers & Event Services, I have a catering enquiry in Ranchi.',
+                    'Hello Women Caterers & Event Services, I have a catering enquiry in Ranchi.',
                     BUSINESS_INFO.whatsappNumber
                   )}
                   target="_blank"

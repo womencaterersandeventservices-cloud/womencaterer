@@ -96,7 +96,7 @@ export function EnquiryForm({ prefill }: EnquiryFormProps) {
     }
 
     const messageLines = [
-      'Namaste Woman Caterers & Event Services,',
+      'Namaste Women Caterers & Event Services,',
       'I would like to request a catering quote:',
       '',
       `Name: ${trimmedName}`,

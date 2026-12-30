@@ -1,6 +1,6 @@
 export const BUSINESS_INFO = {
-  name: 'Woman Caterers & Event Services',
-  shortName: 'Woman Caterers',
+  name: 'Women Caterers & Event Services',
+  shortName: 'Women Caterers',
   proprietor: 'Chumki Das',
   locationShort: 'Lalpur, Ranchi, Jharkhand',
   address: 'Lalpur, Ranchi – 834001, Jharkhand',
@@ -26,8 +26,9 @@ export const BUSINESS_INFO = {
 };
 
 export const MEDIA_ASSETS = {
-  logo: '/assets/aistudio/WhatsApp_Image_2026-12-19_at_19.45.59__2__2a4362fd.jpeg',
+  logo: '/assets/aistudio/Woman_Caterers_Elegant_Logo_53462d9b.png',
   promoVideo: '/assets/aistudio/Untitled_design_-_2026-12-17T151548.726_21e8f630.mp4',
+  promoVideo2: '/assets/aistudio/WC_1___3__4cd9293d.mp4',
   heroWomenCatering: '/src/assets/images/hero_women_catering_1798634895234.jpg',
   aboutBengaliChefs: '/src/assets/images/about_bengali_chefs_1798634896454.jpg',
   bengaliFeastThali: '/src/assets/images/bengali_feast_thali_1798634895209.jpg',
